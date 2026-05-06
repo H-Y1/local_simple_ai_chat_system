@@ -1,0 +1,2 @@
+# local_simple_ai_chat_system
+简单用于本地的AI聊天的软件
