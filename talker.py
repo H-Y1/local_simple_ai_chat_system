@@ -580,7 +580,7 @@ def set_memory():
 	system_setting_init = ""
 	if len(system_setting.get("1.0", tk.END)) > 1:
 		system_setting_init = system_setting.get("1.0", tk.END)
-	if len(setting_base.get_memory_setting()) < 5:
+	if len(setting_base.get_memory_setting().strip("\n")) < 5:
 		setting_base.set_memory_setting("\
 # 任务需求\n\
 你是专属长期文本的记忆总结智能体，负责整合旧记忆+最新一轮对话，迭代升级记忆库，实现接近永久长效记忆留存。\n\
