@@ -9,7 +9,7 @@ class SettingBase:
 	# 多按钮
 	_enable_multiple_images = 0
 	# 显示深度思考内容
-	_show_thinking_content = 0
+	_show_thinking_content = 1
 	# 深度思考
 	_enable_thinking_type = 0
 	use_font = ""
